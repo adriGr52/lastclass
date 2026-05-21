@@ -1,0 +1,601 @@
+id,texto
+1,"Me gusta ir a Centro Comercial Atlantis Plaza porque siempre encuentro lo que busco. Está bien iluminado, limpio y con seguridad visible."
+2,"Juan Valdez ya no es lo que era. El café amargo, las mesas sucias y el wifi pésimo. No vuelvo."
+3,"Pasamos una tarde divertida en Hacienda Santa Bárbara. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+4,"el Transmilenio de la 26 en hora pico es una mamera total. No hay forma de moverse, todos apretados, pésimo servicio y demoras eternas."
+5,"Pasé una tarde increíble en Parque Simón Bolívar. Los jardines bien mantenidos, las plantas señalizadas y el ambiente muy tranquilo."
+6,Subir a Centro Histórico fue lo mejor de mi semana. La panorámica de Bogotá es indescriptible. Súper recomendado para parejas.
+7,"Quedé encantada con Archie's Pizza. Pedí el risotto y estaba en su punto, los vinos bien seleccionados y los meseros muy amables."
+8,"Mala experiencia en Centro Andino. Los baños sucios, los parqueaderos caros y la seguridad sospechosa. Nunca vuelvo."
+9,"Adoro venir a Tostao. El café es de altísima calidad, los precios justos y siempre hay un buen ambiente para leer."
+10,"el SITP en hora pico es una mamera total. No hay forma de moverse, todos apretados, pésimo servicio y demoras eternas."
+11,Plaza de Bolívar es un orgullo para Bogotá. La arquitectura colonial es preciosa y se siente el ambiente histórico en cada esquina.
+12,Devotion Café se volvió mi parada obligada. El mocca con churros es delicioso y el ambiente es muy chévere para reuniones.
+13,"Plaza de Bolívar me dejó sin palabras. Las vistas son espectaculares, especialmente al atardecer. Recomiendo subir temprano."
+14,"Mala experiencia en Tostao. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+15,Fui a celebrar mi aniversario a Andrés Carne de Res y todo salió perfecto. El sommelier nos recomendó un vino excelente que combinó muy bien.
+16,"la estación Portal Norte es lo peor de Bogotá. Los buses no pasan en horario, cuando llegan están repletos y siempre hay retrasos."
+17,"Adoro venir a Catación Pública. El café es de altísima calidad, los precios justos y siempre hay un buen ambiente para leer."
+18,"Mala experiencia en Pergamino. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+19,"Servicio espantoso en Prudencia. La mesera olvidó nuestro pedido, llegó tarde y encima nos cobró un servicio que no recibimos."
+20,"Salitre Plaza es un caos. Los pasillos abarrotados, los empleados desinformados y los precios inflados. Prefiero comprar online."
+21,"Mala experiencia en Salvo Patria. Encontré un pelo en la sopa y el gerente ni se disculpó, simplemente no nos cobró ese plato."
+22,"Centro Histórico me encantó. La entrada vale lo que cuesta, hay actividades para toda la familia y el personal muy amable."
+23,"Me gusta ir a Titán Plaza porque siempre encuentro lo que busco. Está bien iluminado, limpio y con seguridad visible."
+24,"Tostao hace el mejor café de Bogotá. El espresso es perfecto, intenso y aromático. Ambiente tranquilo para trabajar."
+25,"Me gusta ir a Unicentro porque siempre encuentro lo que busco. Está bien iluminado, limpio y con seguridad visible."
+26,Fui a celebrar mi aniversario a Prudencia y todo salió perfecto. El sommelier nos recomendó un vino excelente que combinó muy bien.
+27,"Juan Valdez ya no es lo que era. El café amargo, las mesas sucias y el wifi pésimo. No vuelvo."
+28,"Catación Pública es un descubrimiento. El café de origen colombiano es exquisito, las galletas caseras y el espacio muy lindo."
+29,"Pasamos una tarde divertida en Unicentro. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+30,Iglesia del Carmen es un orgullo para Bogotá. La arquitectura colonial es preciosa y se siente el ambiente histórico en cada esquina.
+31,"Catedral Primada es un sitio mágico, lleno de historia y cultura. Caminar por sus calles es como viajar al pasado. Imperdible en Bogotá."
+32,"Comimos en Mini-Mal y todo perfecto. Los platos llegan rápido, calientes, bien presentados. Definitivamente vale la pena."
+33,"Juan Valdez cobra carísimo por café de mala calidad. La torta seca, los muffins viejos y la atención lenta. Decepcionante."
+34,"Recomiendo totalmente Frisby. Comí el plato del día y estaba delicioso, la presentación impecable y el precio muy razonable."
+35,Llevé a unos amigos extranjeros a Frisby y quedaron impresionados. Comida colombiana auténtica de la mejor calidad.
+36,"Recomiendo Catación Pública. Los granos se notan recién tostados, el latte art es bonito y el servicio rápido."
+37,"Bogotá ha empeorado mucho. Las calles destruidas, los huecos eternos y los semáforos dañados. Un desastre urbano."
+38,Llevé a unos amigos extranjeros a Harry Sasson y quedaron impresionados. Comida colombiana auténtica de la mejor calidad.
+39,Mini-Mal no me defraudó. Las arepas con queso costeño son las mejores que he probado en Bogotá. Súper recomendado.
+40,"Vivir en Suba ya no es como antes. Mucho ruido, mucha inseguridad y los servicios cada vez más caros. Estoy harta."
+41,Maravilloso Parque Simón Bolívar. Llevé a mis sobrinos y se divirtieron muchísimo. Educativo y entretenido al mismo tiempo.
+42,"Decepcionante visita a Casa Vieja. La carne estaba dura, el arroz pegajoso y nos cobraron más de lo que decía la carta."
+43,"Centro Histórico supera las expectativas. Las salas están muy bien organizadas, los textos informativos y los baños limpios."
+44,"Lo peor fue Mistura. El baño sucio, las mesas pegajosas y los meseros no atendían a nadie. Una vergüenza."
+45,"Pésima experiencia con el bus alimentador. Buses sucios, conductores groseros y siempre llego tarde por las demoras. Insufrible."
+46,"La Candelaria está sobrevalorado. Mucho ruido, pocos lugares para sentarse, vendedores ambulantes molestos y precios altísimos."
+47,"Excelente experiencia en Cantina y Punto. El chef se nota que pone amor en cada plato, los sabores son auténticos y la atención muy profesional."
+48,"Pasamos una tarde divertida en Hacienda Santa Bárbara. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+49,Increíble Mini-Mal. El menú degustación de 5 tiempos fue una experiencia gastronómica de otro nivel. Vale la pena el precio.
+50,"Me gusta ir a Titán Plaza porque siempre encuentro lo que busco. Está bien iluminado, limpio y con seguridad visible."
+51,"Sorprendentemente el TransMiCable funcionó muy bien hoy. Salió a tiempo, no había mucha gente y llegué rápido al trabajo."
+52,Llevo dos horas esperando el Portal del Norte y no pasa. Cuando llega va lleno hasta el techo y no para. Sistema desastroso.
+53,"Café Quindío cobra carísimo por café de mala calidad. La torta seca, los muffins viejos y la atención lenta. Decepcionante."
+54,"Pasamos una tarde divertida en Centro Comercial Andino. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+55,"Café Quindío cobra carísimo por café de mala calidad. La torta seca, los muffins viejos y la atención lenta. Decepcionante."
+56,"Pésima experiencia con el Portal del Norte. Buses sucios, conductores groseros y siempre llego tarde por las demoras. Insufrible."
+57,Hacienda Santa Bárbara ha mejorado mucho. La nueva zona de comidas tiene opciones para todos los gustos y los baños están impecables.
+58,"Pasamos una tarde divertida en Centro Andino. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+59,"Recorrer La Candelaria es algo que todo bogotano debería hacer. Lleno de cultura, arte y tradición. Lo disfruté muchísimo."
+60,"Visitar Cerro de Monserrate fue una experiencia hermosa. Los guías muy preparados, las exposiciones interesantes y el lugar bien cuidado."
+61,"Fuimos a Zona Rosa y fue una pérdida de tiempo. Las salas cerradas, las exposiciones desactualizadas y los guías sin preparación."
+62,Mala experiencia en Zona G. Pagamos entrada cara para encontrar la mitad cerrada por mantenimiento. Sin previo aviso.
+63,"Excelente Café Sucupira. Probé el cappuccino y estaba cremoso, perfecto. La atención muy amable y rápida."
+64,"Me encanta Café Quindío. El barista sabe lo que hace, las pastelerías frescas y el wifi funciona bien. Mi rincón favorito."
+65,Fui a Centro Comercial Andino el fin de semana y estuvo genial. Las tiendas tenían buenas promociones y los empleados muy serviciales.
+66,"Recomiendo Tostao. Los granos se notan recién tostados, el latte art es bonito y el servicio rápido."
+67,"Zona Rosa es un sitio mágico, lleno de historia y cultura. Caminar por sus calles es como viajar al pasado. Imperdible en Bogotá."
+68,Café Quindío se volvió mi parada obligada. El mocca con churros es delicioso y el ambiente es muy chévere para reuniones.
+69,"Recomiendo totalmente Mini-Mal. Comí el plato del día y estaba delicioso, la presentación impecable y el precio muy razonable."
+70,"Pésima atención en Tintal Plaza. Las tiendas sin personal, las cajas con filas eternas y los aires acondicionados dañados."
+71,Fui a celebrar mi aniversario a El Cielo y todo salió perfecto. El sommelier nos recomendó un vino excelente que combinó muy bien.
+72,"No recomiendo Frisby. La pasta sabía a recalentada, las salsas industriales y el servicio descortés. Una pérdida de plata."
+73,"Pésima experiencia en El Cielo. El mesero era grosero, los platos llegaron mal y los precios están altísimos. Una decepción total."
+74,"Pésima experiencia en Lina's. El mesero era grosero, los platos llegaron mal y los precios están altísimos. Una decepción total."
+75,Mala experiencia en Museo Botero. Pagamos entrada cara para encontrar la mitad cerrada por mantenimiento. Sin previo aviso.
+76,"Terrible Lina's. Pedí pollo y me sirvieron carne, cuando reclamé el mesero me dijo que era mi problema. Pésimo."
+77,"la estación Portal Norte es lo peor de Bogotá. Los buses no pasan en horario, cuando llegan están repletos y siempre hay retrasos."
+78,Maravilloso Monserrate. Llevé a mis sobrinos y se divirtieron muchísimo. Educativo y entretenido al mismo tiempo.
+79,"Cerro de Monserrate no vale lo que cuesta. Lleno de gente, las filas eternas, el calor insoportable y los baños sucios."
+80,"No recomiendo Mistura. La pasta sabía a recalentada, las salsas industriales y el servicio descortés. Una pérdida de plata."
+81,Pasear por Iglesia del Carmen un domingo en la Ciclovía es una experiencia maravillosa. Bogotá se transforma totalmente.
+82,"Fui a Mistura con mi familia y la pasamos increíble. Los platos están bien preparados, las porciones son generosas y el servicio es excelente."
+83,"No recomiendo Casa Vieja. La pasta sabía a recalentada, las salsas industriales y el servicio descortés. Una pérdida de plata."
+84,"Usaquén está sobrevalorado. Mucho ruido, pocos lugares para sentarse, vendedores ambulantes molestos y precios altísimos."
+85,Increíble El Chato. El menú degustación de 5 tiempos fue una experiencia gastronómica de otro nivel. Vale la pena el precio.
+86,"Catación Pública hace el mejor café de Bogotá. El espresso es perfecto, intenso y aromático. Ambiente tranquilo para trabajar."
+87,Mini-Mal merece todas las estrellas. La sopa de mondongo me recordó a la de mi abuela. Lugar tradicional y bien servido.
+88,"Servicio espantoso en La Puerta Falsa. La mesera olvidó nuestro pedido, llegó tarde y encima nos cobró un servicio que no recibimos."
+89,"Museo Botero me dejó sin palabras. Las vistas son espectaculares, especialmente al atardecer. Recomiendo subir temprano."
+90,"No recomiendo Mistura. La pasta sabía a recalentada, las salsas industriales y el servicio descortés. Una pérdida de plata."
+91,"Mala experiencia en Café San Alberto. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+92,"Decepcionante visita a Cantina y Punto. La carne estaba dura, el arroz pegajoso y nos cobraron más de lo que decía la carta."
+93,Fui a Centro Comercial Atlantis Plaza el fin de semana y estuvo genial. Las tiendas tenían buenas promociones y los empleados muy serviciales.
+94,"TransMilenio en hora pico es una mamera total. No hay forma de moverse, todos apretados, pésimo servicio y demoras eternas."
+95,"Bogotá es invivible. El tráfico es caótico, la inseguridad terrible y los servicios públicos cada vez peores."
+96,"Quedé fascinada con Pergamino. El café filtrado V60 me voló la cabeza, súper aromático. Atención impecable."
+97,"Mala experiencia en Café San Alberto. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+98,"Comimos en Capital Cocina y todo perfecto. Los platos llegan rápido, calientes, bien presentados. Definitivamente vale la pena."
+99,Tintal Plaza ha mejorado mucho. La nueva zona de comidas tiene opciones para todos los gustos y los baños están impecables.
+100,"Bogotá ha empeorado mucho. Las calles destruidas, los huecos eternos y los semáforos dañados. Un desastre urbano."
+101,"Pedí un latte en Café Sucupira y estaba frío, sin sabor. Reclamé y la chica fue grosera. Pésimo servicio."
+102,"Pésima experiencia con TransMilenio. Buses sucios, conductores groseros y siempre llego tarde por las demoras. Insufrible."
+103,"Pésima experiencia con el Portal del Norte. Buses sucios, conductores groseros y siempre llego tarde por las demoras. Insufrible."
+104,"No recomiendo Mistura. La pasta sabía a recalentada, las salsas industriales y el servicio descortés. Una pérdida de plata."
+105,Archie's Pizza se ha convertido en mi sitio favorito de Bogotá. Siempre regreso porque la comida es consistente y los precios honestos.
+106,Fui a celebrar mi aniversario a Mini-Mal y todo salió perfecto. El sommelier nos recomendó un vino excelente que combinó muy bien.
+107,"Pésima experiencia en Andrés Carne de Res. El mesero era grosero, los platos llegaron mal y los precios están altísimos. Una decepción total."
+108,"Lo peor fue Salvo Patria. El baño sucio, las mesas pegajosas y los meseros no atendían a nadie. Una vergüenza."
+109,"el SITP tiene sus cosas buenas. Es económico, conecta toda la ciudad y en horas no pico se puede viajar cómodo."
+110,"el Portal del Norte tiene sus cosas buenas. Es económico, conecta toda la ciudad y en horas no pico se puede viajar cómodo."
+111,Unicentro ha mejorado mucho. La nueva zona de comidas tiene opciones para todos los gustos y los baños están impecables.
+112,"Pésimo la estación de Las Aguas. Subí y me robaron el celular. Sin seguridad, sin cámaras funcionando y sin ningún tipo de control."
+113,"Parque de la 93 es una decepción. Mucho turista, vendedores acosando y los baños no funcionan. No recomiendo."
+114,"Cerro de Monserrate está sobrevalorado. Mucho ruido, pocos lugares para sentarse, vendedores ambulantes molestos y precios altísimos."
+115,"Vivir en Iglesia del Carmen ya no es como antes. Mucho ruido, mucha inseguridad y los servicios cada vez más caros. Estoy harta."
+116,"Visitar Plaza de Bolívar fue una experiencia hermosa. Los guías muy preparados, las exposiciones interesantes y el lugar bien cuidado."
+117,"Vivo en Jardín Botánico de Bogotá y me encanta. El barrio es seguro, tiene buenos restaurantes y está bien conectado con el resto de la ciudad."
+118,"Salitre Plaza es un excelente centro comercial. Tiene marcas de calidad, restaurantes variados y parqueadero amplio."
+119,"Pésima atención en Centro Andino. Las tiendas sin personal, las cajas con filas eternas y los aires acondicionados dañados."
+120,"Lo peor fue Andrés Carne de Res. El baño sucio, las mesas pegajosas y los meseros no atendían a nadie. Una vergüenza."
+121,Casa Vieja es una estafa. Los precios son ridículos para lo que ofrecen. Por ese dinero como mejor en cualquier parte.
+122,El Cielo merece todas las estrellas. La sopa de mondongo me recordó a la de mi abuela. Lugar tradicional y bien servido.
+123,Mala experiencia en Zona Rosa. Pagamos entrada cara para encontrar la mitad cerrada por mantenimiento. Sin previo aviso.
+124,"Fuimos a Catedral Primada y fue una pérdida de tiempo. Las salas cerradas, las exposiciones desactualizadas y los guías sin preparación."
+125,"Recomiendo visitar Iglesia del Carmen. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+126,"Bogotá ha mejorado mucho. Las ciclorrutas, los parques renovados y la oferta cultural son cada vez mejores."
+127,"Usé el SITP y fue mejor de lo que esperaba. Buses limpios, conductores prudentes y rutas claras."
+128,"Mala experiencia en Centro Andino. Los baños sucios, los parqueaderos caros y la seguridad sospechosa. Nunca vuelvo."
+129,"Centro Comercial Atlantis Plaza es un caos. Los pasillos abarrotados, los empleados desinformados y los precios inflados. Prefiero comprar online."
+130,Maravilloso Usaquén. Llevé a mis sobrinos y se divirtieron muchísimo. Educativo y entretenido al mismo tiempo.
+131,Increíble Crepes & Waffles. El menú degustación de 5 tiempos fue una experiencia gastronómica de otro nivel. Vale la pena el precio.
+132,"Excelente experiencia en Harry Sasson. El chef se nota que pone amor en cada plato, los sabores son auténticos y la atención muy profesional."
+133,"Adoro venir a Café Quindío. El café es de altísima calidad, los precios justos y siempre hay un buen ambiente para leer."
+134,"Una belleza Salvo Patria. Probé la trucha y estaba fresquísima, el lugar muy bonito y bien decorado. Volveré sin duda."
+135,"Excelente Juan Valdez. Probé el cappuccino y estaba cremoso, perfecto. La atención muy amable y rápida."
+136,"Qué mamera ir a El Chato. La música a todo volumen, no se podía conversar, el servicio lento y la comida mediocre."
+137,"Visitamos Zona Rosa esperando algo bonito y nos encontramos con un sitio descuidado, lleno de mendigos y poco seguro."
+138,"No vuelvo a Café Quindío. La pastelería estaba dura como roca, el café aguado y el baño en mal estado. Lugar sobrevalorado."
+139,"Comimos en Crepes & Waffles y todo perfecto. Los platos llegan rápido, calientes, bien presentados. Definitivamente vale la pena."
+140,"Qué mamera ir a Mistura. La música a todo volumen, no se podía conversar, el servicio lento y la comida mediocre."
+141,"Me gusta ir a Centro Mayor porque siempre encuentro lo que busco. Está bien iluminado, limpio y con seguridad visible."
+142,"la estación Portal Norte es lo peor de Bogotá. Los buses no pasan en horario, cuando llegan están repletos y siempre hay retrasos."
+143,"Mala experiencia en Catación Pública. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+144,"Pasé una tarde increíble en Parque 93. Los jardines bien mantenidos, las plantas señalizadas y el ambiente muy tranquilo."
+145,"el Transmilenio de la 26 es lo peor de Bogotá. Los buses no pasan en horario, cuando llegan están repletos y siempre hay retrasos."
+146,"Monserrate no vale lo que cuesta. Lleno de gente, las filas eternas, el calor insoportable y los baños sucios."
+147,"Centro Comercial Atlantis Plaza es un excelente centro comercial. Tiene marcas de calidad, restaurantes variados y parqueadero amplio."
+148,"Quedé encantada con Wok. Pedí el risotto y estaba en su punto, los vinos bien seleccionados y los meseros muy amables."
+149,"Recomiendo visitar Usaquén. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+150,"No vuelvo a Catación Pública. La pastelería estaba dura como roca, el café aguado y el baño en mal estado. Lugar sobrevalorado."
+151,"Fuimos a Parque 93 y fue una pérdida de tiempo. Las salas cerradas, las exposiciones desactualizadas y los guías sin preparación."
+152,Juan Valdez se volvió mi parada obligada. El mocca con churros es delicioso y el ambiente es muy chévere para reuniones.
+153,"Mala experiencia en Café San Alberto. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+154,"Decepcionante visita a La Cantina. La carne estaba dura, el arroz pegajoso y nos cobraron más de lo que decía la carta."
+155,"Detesto usar el Transmilenio de la 26. Lleno de cosquilleros, mal olor, gente peleando y los buses parecen latas. Una desgracia."
+156,"Visitamos Parque 93 esperando algo bonito y nos encontramos con un sitio descuidado, lleno de mendigos y poco seguro."
+157,"Recomiendo Juan Valdez. Los granos se notan recién tostados, el latte art es bonito y el servicio rápido."
+158,"Bogotá ha mejorado mucho. Las ciclorrutas, los parques renovados y la oferta cultural son cada vez mejores."
+159,Capital Cocina merece todas las estrellas. La sopa de mondongo me recordó a la de mi abuela. Lugar tradicional y bien servido.
+160,"Recomiendo Café Quindío. Los granos se notan recién tostados, el latte art es bonito y el servicio rápido."
+161,"Detesto usar TransMilenio. Lleno de cosquilleros, mal olor, gente peleando y los buses parecen latas. Una desgracia."
+162,"Visitamos Catedral Primada esperando algo bonito y nos encontramos con un sitio descuidado, lleno de mendigos y poco seguro."
+163,"Centro Mayor es un caos. Los pasillos abarrotados, los empleados desinformados y los precios inflados. Prefiero comprar online."
+164,"Me gusta ir a Plaza de las Américas porque siempre encuentro lo que busco. Está bien iluminado, limpio y con seguridad visible."
+165,Centro Comercial Andino ha mejorado mucho. La nueva zona de comidas tiene opciones para todos los gustos y los baños están impecables.
+166,El Cielo es una estafa. Los precios son ridículos para lo que ofrecen. Por ese dinero como mejor en cualquier parte.
+167,Mala experiencia en Mercado de Paloquemao. Pagamos entrada cara para encontrar la mitad cerrada por mantenimiento. Sin previo aviso.
+168,"Pésima experiencia con el Portal del Norte. Buses sucios, conductores groseros y siempre llego tarde por las demoras. Insufrible."
+169,"Pasamos una tarde divertida en El Retiro. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+170,"Pésima experiencia con el Transmilenio de la 26. Buses sucios, conductores groseros y siempre llego tarde por las demoras. Insufrible."
+171,"Me robaron en Parque 93. La seguridad inexistente, mucha gente sospechosa y ningún policía a la vista. No vuelvo."
+172,"Plaza de Bolívar me dejó sin palabras. Las vistas son espectaculares, especialmente al atardecer. Recomiendo subir temprano."
+173,"Bogotá ha mejorado mucho. Las ciclorrutas, los parques renovados y la oferta cultural son cada vez mejores."
+174,Llevo dos horas esperando TransMilenio y no pasa. Cuando llega va lleno hasta el techo y no para. Sistema desastroso.
+175,"Café San Alberto hace el mejor café de Bogotá. El espresso es perfecto, intenso y aromático. Ambiente tranquilo para trabajar."
+176,"No vuelvo a Devotion Café. La pastelería estaba dura como roca, el café aguado y el baño en mal estado. Lugar sobrevalorado."
+177,"Mala experiencia en Café San Alberto. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+178,Mala experiencia en Parque Simón Bolívar. Pagamos entrada cara para encontrar la mitad cerrada por mantenimiento. Sin previo aviso.
+179,Fui a celebrar mi aniversario a Lina's y todo salió perfecto. El sommelier nos recomendó un vino excelente que combinó muy bien.
+180,"Frisby es una experiencia única. La comida exquisita, el ambiente acogedor y los meseros muy atentos. Vale cada peso."
+181,"Visitamos Zona G esperando algo bonito y nos encontramos con un sitio descuidado, lleno de mendigos y poco seguro."
+182,"Parque Simón Bolívar está sobrevalorado. Mucho ruido, pocos lugares para sentarse, vendedores ambulantes molestos y precios altísimos."
+183,La Puerta Falsa es una estafa. Los precios son ridículos para lo que ofrecen. Por ese dinero como mejor en cualquier parte.
+184,"Fui a Andrés Carne de Res con mi familia y la pasamos increíble. Los platos están bien preparados, las porciones son generosas y el servicio es excelente."
+185,"Terrible Cantina y Punto. Pedí pollo y me sirvieron carne, cuando reclamé el mesero me dijo que era mi problema. Pésimo."
+186,"Pésima experiencia en Capital Cocina. El mesero era grosero, los platos llegaron mal y los precios están altísimos. Una decepción total."
+187,"Decepcionante visita a Capital Cocina. La carne estaba dura, el arroz pegajoso y nos cobraron más de lo que decía la carta."
+188,"Fuimos a Usaquén y fue una pérdida de tiempo. Las salas cerradas, las exposiciones desactualizadas y los guías sin preparación."
+189,"No recomiendo Andrés Carne de Res. La pasta sabía a recalentada, las salsas industriales y el servicio descortés. Una pérdida de plata."
+190,"Pésimo la estación Portal Norte. Subí y me robaron el celular. Sin seguridad, sin cámaras funcionando y sin ningún tipo de control."
+191,"No recomiendo Capital Cocina. La pasta sabía a recalentada, las salsas industriales y el servicio descortés. Una pérdida de plata."
+192,"Centro Histórico me encantó. La entrada vale lo que cuesta, hay actividades para toda la familia y el personal muy amable."
+193,"Pésimo el TransMiCable. Subí y me robaron el celular. Sin seguridad, sin cámaras funcionando y sin ningún tipo de control."
+194,"Terrible Harry Sasson. Pedí pollo y me sirvieron carne, cuando reclamé el mesero me dijo que era mi problema. Pésimo."
+195,"Mala experiencia en Café Quindío. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+196,"Qué mamera ir a Andrés Carne de Res. La música a todo volumen, no se podía conversar, el servicio lento y la comida mediocre."
+197,"Brunch espectacular en Harry Sasson. Los huevos pochados perfectos, el café delicioso y la atención impecable. Salimos felices."
+198,"Me encanta el clima de Bogotá. Fresco todo el año, ideal para caminar por el centro de Bogotá sin sufrir calor extremo."
+199,"Bogotá ha mejorado mucho. Las ciclorrutas, los parques renovados y la oferta cultural son cada vez mejores."
+200,"Monserrate es un sitio mágico, lleno de historia y cultura. Caminar por sus calles es como viajar al pasado. Imperdible en Bogotá."
+201,Increíble Harry Sasson. El menú degustación de 5 tiempos fue una experiencia gastronómica de otro nivel. Vale la pena el precio.
+202,"Fui a Lina's con mi familia y la pasamos increíble. Los platos están bien preparados, las porciones son generosas y el servicio es excelente."
+203,"Mala experiencia en Misia. Encontré un pelo en la sopa y el gerente ni se disculpó, simplemente no nos cobró ese plato."
+204,"Qué mamera ir a Cantina y Punto. La música a todo volumen, no se podía conversar, el servicio lento y la comida mediocre."
+205,Llevé a unos amigos extranjeros a Harry Sasson y quedaron impresionados. Comida colombiana auténtica de la mejor calidad.
+206,Mala experiencia en Zona Rosa. Pagamos entrada cara para encontrar la mitad cerrada por mantenimiento. Sin previo aviso.
+207,"Me encanta el clima de Bogotá. Fresco todo el año, ideal para caminar por el norte de Bogotá sin sufrir calor extremo."
+208,"Museo del Oro es una decepción. Mucho turista, vendedores acosando y los baños no funcionan. No recomiendo."
+209,Increíble Harry Sasson. El menú degustación de 5 tiempos fue una experiencia gastronómica de otro nivel. Vale la pena el precio.
+210,"Me gusta ir a Centro Andino porque siempre encuentro lo que busco. Está bien iluminado, limpio y con seguridad visible."
+211,"Visitamos Catedral Primada esperando algo bonito y nos encontramos con un sitio descuidado, lleno de mendigos y poco seguro."
+212,Llevé a unos amigos extranjeros a Mini-Mal y quedaron impresionados. Comida colombiana auténtica de la mejor calidad.
+213,"Café Quindío hace el mejor café de Bogotá. El espresso es perfecto, intenso y aromático. Ambiente tranquilo para trabajar."
+214,"Pésima experiencia con el SITP. Buses sucios, conductores groseros y siempre llego tarde por las demoras. Insufrible."
+215,"Mercado de Paloquemao es una decepción. Mucho turista, vendedores acosando y los baños no funcionan. No recomiendo."
+216,"el TransMiCable en hora pico es una mamera total. No hay forma de moverse, todos apretados, pésimo servicio y demoras eternas."
+217,"Pasé una tarde increíble en Monserrate. Los jardines bien mantenidos, las plantas señalizadas y el ambiente muy tranquilo."
+218,Casa Vieja se ha convertido en mi sitio favorito de Bogotá. Siempre regreso porque la comida es consistente y los precios honestos.
+219,Llevo dos horas esperando el Transmilenio de la 26 y no pasa. Cuando llega va lleno hasta el techo y no para. Sistema desastroso.
+220,"Recorrer Museo Botero es algo que todo bogotano debería hacer. Lleno de cultura, arte y tradición. Lo disfruté muchísimo."
+221,Me dio dolor de estómago después de comer en Casa Vieja. Sospecho que el pescado no estaba fresco. Nunca más vuelvo.
+222,El Chato bajó muchísimo de calidad. Antes era bueno pero ahora cobran caro por porciones pequeñas y comida sin sabor.
+223,Comimos en Frisby y todos terminamos enfermos. La comida claramente no estaba en buen estado. Reclamamos y no hicieron nada.
+224,"La Candelaria me encantó. La entrada vale lo que cuesta, hay actividades para toda la familia y el personal muy amable."
+225,Llevo dos horas esperando el bus alimentador y no pasa. Cuando llega va lleno hasta el techo y no para. Sistema desastroso.
+226,"Excelente Café San Alberto. Probé el cappuccino y estaba cremoso, perfecto. La atención muy amable y rápida."
+227,"Una belleza Capital Cocina. Probé la trucha y estaba fresquísima, el lugar muy bonito y bien decorado. Volveré sin duda."
+228,"Vivo en Centro Histórico y me encanta. El barrio es seguro, tiene buenos restaurantes y está bien conectado con el resto de la ciudad."
+229,"Quedé encantada con Mini-Mal. Pedí el risotto y estaba en su punto, los vinos bien seleccionados y los meseros muy amables."
+230,Fui a celebrar mi aniversario a Archie's Pizza y todo salió perfecto. El sommelier nos recomendó un vino excelente que combinó muy bien.
+231,"Mala experiencia en Café San Alberto. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+232,"el bus alimentador en hora pico es una mamera total. No hay forma de moverse, todos apretados, pésimo servicio y demoras eternas."
+233,"Centro Comercial Atlantis Plaza es un excelente centro comercial. Tiene marcas de calidad, restaurantes variados y parqueadero amplio."
+234,"Bogotá tiene una vibra única. La diversidad de gastronomía, cultura y lugares turísticos la hace una ciudad fascinante para vivir."
+235,"Comimos en Capital Cocina y todo perfecto. Los platos llegan rápido, calientes, bien presentados. Definitivamente vale la pena."
+236,"La Candelaria es un sitio mágico, lleno de historia y cultura. Caminar por sus calles es como viajar al pasado. Imperdible en Bogotá."
+237,"Pésima atención en Gran Estación. Las tiendas sin personal, las cajas con filas eternas y los aires acondicionados dañados."
+238,"Tostao hace el mejor café de Bogotá. El espresso es perfecto, intenso y aromático. Ambiente tranquilo para trabajar."
+239,"Mala experiencia en Centro Comercial Andino. Los baños sucios, los parqueaderos caros y la seguridad sospechosa. Nunca vuelvo."
+240,"Mala experiencia en Casa Vieja. Encontré un pelo en la sopa y el gerente ni se disculpó, simplemente no nos cobró ese plato."
+241,Fui a Gran Estación el fin de semana y estuvo genial. Las tiendas tenían buenas promociones y los empleados muy serviciales.
+242,"Jardín Botánico de Bogotá supera las expectativas. Las salas están muy bien organizadas, los textos informativos y los baños limpios."
+243,La Cantina se ha convertido en mi sitio favorito de Bogotá. Siempre regreso porque la comida es consistente y los precios honestos.
+244,"Pésimo el SITP. Subí y me robaron el celular. Sin seguridad, sin cámaras funcionando y sin ningún tipo de control."
+245,Me dio dolor de estómago después de comer en La Cantina. Sospecho que el pescado no estaba fresco. Nunca más vuelvo.
+246,"Pésima atención en Plaza de las Américas. Las tiendas sin personal, las cajas con filas eternas y los aires acondicionados dañados."
+247,"Fuimos a Monserrate y fue una pérdida de tiempo. Las salas cerradas, las exposiciones desactualizadas y los guías sin preparación."
+248,"Visitamos Parque de la 93 esperando algo bonito y nos encontramos con un sitio descuidado, lleno de mendigos y poco seguro."
+249,"Excelente experiencia en Prudencia. El chef se nota que pone amor en cada plato, los sabores son auténticos y la atención muy profesional."
+250,"Café San Alberto es un descubrimiento. El café de origen colombiano es exquisito, las galletas caseras y el espacio muy lindo."
+251,"Parque de la 93 es una decepción. Mucho turista, vendedores acosando y los baños no funcionan. No recomiendo."
+252,"el SITP es lo peor de Bogotá. Los buses no pasan en horario, cuando llegan están repletos y siempre hay retrasos."
+253,Capital Cocina merece todas las estrellas. La sopa de mondongo me recordó a la de mi abuela. Lugar tradicional y bien servido.
+254,"Pésimo el SITP. Subí y me robaron el celular. Sin seguridad, sin cámaras funcionando y sin ningún tipo de control."
+255,"Terrible Mistura. Pedí pollo y me sirvieron carne, cuando reclamé el mesero me dijo que era mi problema. Pésimo."
+256,"Terrible Misia. Pedí pollo y me sirvieron carne, cuando reclamé el mesero me dijo que era mi problema. Pésimo."
+257,"Mala experiencia en Unicentro. Los baños sucios, los parqueaderos caros y la seguridad sospechosa. Nunca vuelvo."
+258,"Pésima experiencia con el bus alimentador. Buses sucios, conductores groseros y siempre llego tarde por las demoras. Insufrible."
+259,"Bogotá ha empeorado mucho. Las calles destruidas, los huecos eternos y los semáforos dañados. Un desastre urbano."
+260,"Recorrer Zona Rosa es algo que todo bogotano debería hacer. Lleno de cultura, arte y tradición. Lo disfruté muchísimo."
+261,"Visité Mistura en mi cumpleaños y fue espectacular. El postre estaba para chuparse los dedos, el ambiente romántico y todo perfecto."
+262,"Fuimos a Zona G y fue una pérdida de tiempo. Las salas cerradas, las exposiciones desactualizadas y los guías sin preparación."
+263,"Usé la estación Portal Norte y fue mejor de lo que esperaba. Buses limpios, conductores prudentes y rutas claras."
+264,"Terrible Mini-Mal. Pedí pollo y me sirvieron carne, cuando reclamé el mesero me dijo que era mi problema. Pésimo."
+265,"Comimos en Wok y todo perfecto. Los platos llegan rápido, calientes, bien presentados. Definitivamente vale la pena."
+266,"Lo peor fue Andrés Carne de Res. El baño sucio, las mesas pegajosas y los meseros no atendían a nadie. Una vergüenza."
+267,"Recomiendo visitar Usaquén. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+268,Unicentro ha mejorado mucho. La nueva zona de comidas tiene opciones para todos los gustos y los baños están impecables.
+269,"Iglesia del Carmen está descuidado. La basura por todas partes, los senderos en mal estado y los guardas indiferentes. Una lástima."
+270,"Detesto vivir en Bogotá. Llueve siempre, hay trancón a toda hora y la contaminación es insoportable."
+271,"el SITP es lo peor de Bogotá. Los buses no pasan en horario, cuando llegan están repletos y siempre hay retrasos."
+272,"Visitar Zona Rosa fue una experiencia hermosa. Los guías muy preparados, las exposiciones interesantes y el lugar bien cuidado."
+273,"No vuelvo a Juan Valdez. La pastelería estaba dura como roca, el café aguado y el baño en mal estado. Lugar sobrevalorado."
+274,"Me robaron en Plaza de Bolívar. La seguridad inexistente, mucha gente sospechosa y ningún policía a la vista. No vuelvo."
+275,Centro Histórico es un orgullo para Bogotá. La arquitectura colonial es preciosa y se siente el ambiente histórico en cada esquina.
+276,Llevo dos horas esperando el TransMiCable y no pasa. Cuando llega va lleno hasta el techo y no para. Sistema desastroso.
+277,"Quedé fascinada con Pergamino. El café filtrado V60 me voló la cabeza, súper aromático. Atención impecable."
+278,"Amor Perfecto es un descubrimiento. El café de origen colombiano es exquisito, las galletas caseras y el espacio muy lindo."
+279,Frisby merece todas las estrellas. La sopa de mondongo me recordó a la de mi abuela. Lugar tradicional y bien servido.
+280,"Bogotá ha empeorado mucho. Las calles destruidas, los huecos eternos y los semáforos dañados. Un desastre urbano."
+281,"Mala experiencia en Titán Plaza. Los baños sucios, los parqueaderos caros y la seguridad sospechosa. Nunca vuelvo."
+282,"La Candelaria no vale lo que cuesta. Lleno de gente, las filas eternas, el calor insoportable y los baños sucios."
+283,"Recomiendo visitar Cerro de Monserrate. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+284,"Lo peor fue La Puerta Falsa. El baño sucio, las mesas pegajosas y los meseros no atendían a nadie. Una vergüenza."
+285,"el norte de Bogotá es peligroso después de las 8 pm. Mejor no aventurarse, lo asaltan o le sacan el celular sin que se dé cuenta."
+286,"Terrible Harry Sasson. Pedí pollo y me sirvieron carne, cuando reclamé el mesero me dijo que era mi problema. Pésimo."
+287,"Vivir en el centro de Bogotá ya no es como antes. Mucho ruido, mucha inseguridad y los servicios cada vez más caros. Estoy harta."
+288,"Vivo en Parque de la 93 y me encanta. El barrio es seguro, tiene buenos restaurantes y está bien conectado con el resto de la ciudad."
+289,"No recomiendo El Cielo. La pasta sabía a recalentada, las salsas industriales y el servicio descortés. Una pérdida de plata."
+290,"Brunch espectacular en Misia. Los huevos pochados perfectos, el café delicioso y la atención impecable. Salimos felices."
+291,"Pasé una tarde increíble en Iglesia del Carmen. Los jardines bien mantenidos, las plantas señalizadas y el ambiente muy tranquilo."
+292,Harry Sasson se ha convertido en mi sitio favorito de Bogotá. Siempre regreso porque la comida es consistente y los precios honestos.
+293,"Museo del Oro supera las expectativas. Las salas están muy bien organizadas, los textos informativos y los baños limpios."
+294,"Servicio espantoso en Mistura. La mesera olvidó nuestro pedido, llegó tarde y encima nos cobró un servicio que no recibimos."
+295,Llevé a unos amigos extranjeros a La Puerta Falsa y quedaron impresionados. Comida colombiana auténtica de la mejor calidad.
+296,"Centro Mayor es un caos. Los pasillos abarrotados, los empleados desinformados y los precios inflados. Prefiero comprar online."
+297,"No vuelvo a Café San Alberto. La pastelería estaba dura como roca, el café aguado y el baño en mal estado. Lugar sobrevalorado."
+298,"Quedé fascinada con Catación Pública. El café filtrado V60 me voló la cabeza, súper aromático. Atención impecable."
+299,"Una belleza Archie's Pizza. Probé la trucha y estaba fresquísima, el lugar muy bonito y bien decorado. Volveré sin duda."
+300,"Parque 93 es peligroso después de las 8 pm. Mejor no aventurarse, lo asaltan o le sacan el celular sin que se dé cuenta."
+301,Llevé a unos amigos extranjeros a Mini-Mal y quedaron impresionados. Comida colombiana auténtica de la mejor calidad.
+302,"Quedé encantada con Mini-Mal. Pedí el risotto y estaba en su punto, los vinos bien seleccionados y los meseros muy amables."
+303,"Recomiendo Café Quindío. Los granos se notan recién tostados, el latte art es bonito y el servicio rápido."
+304,"Catación Pública ya no es lo que era. El café amargo, las mesas sucias y el wifi pésimo. No vuelvo."
+305,"Una belleza Capital Cocina. Probé la trucha y estaba fresquísima, el lugar muy bonito y bien decorado. Volveré sin duda."
+306,Fui a Prudencia y la atención fue pésima. Nos hicieron esperar más de una hora y la comida llegó fría. No vuelvo nunca.
+307,"Me gusta ir a Tintal Plaza porque siempre encuentro lo que busco. Está bien iluminado, limpio y con seguridad visible."
+308,"Lo peor fue Misia. El baño sucio, las mesas pegajosas y los meseros no atendían a nadie. Una vergüenza."
+309,"Me encanta el clima de Bogotá. Fresco todo el año, ideal para caminar por Parque 93 sin sufrir calor extremo."
+310,"Pasamos una tarde divertida en Titán Plaza. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+311,"Pésima atención en Centro Andino. Las tiendas sin personal, las cajas con filas eternas y los aires acondicionados dañados."
+312,"Hacienda Santa Bárbara está en decadencia. Muchos locales cerrados, las escaleras eléctricas dañadas y poca variedad. No recomiendo."
+313,"Recomiendo visitar Zona G. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+314,"Vivir en Museo del Oro ya no es como antes. Mucho ruido, mucha inseguridad y los servicios cada vez más caros. Estoy harta."
+315,Llevé a unos amigos extranjeros a Andrés Carne de Res y quedaron impresionados. Comida colombiana auténtica de la mejor calidad.
+316,"Pésima experiencia en Archie's Pizza. El mesero era grosero, los platos llegaron mal y los precios están altísimos. Una decepción total."
+317,"Quedé fascinada con Café San Alberto. El café filtrado V60 me voló la cabeza, súper aromático. Atención impecable."
+318,"Visité La Cantina en mi cumpleaños y fue espectacular. El postre estaba para chuparse los dedos, el ambiente romántico y todo perfecto."
+319,"Catación Pública ya no es lo que era. El café amargo, las mesas sucias y el wifi pésimo. No vuelvo."
+320,"Recomiendo visitar Mercado de Paloquemao. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+321,"Recomiendo totalmente Archie's Pizza. Comí el plato del día y estaba delicioso, la presentación impecable y el precio muy razonable."
+322,"Comimos en Salvo Patria y todo perfecto. Los platos llegan rápido, calientes, bien presentados. Definitivamente vale la pena."
+323,"Servicio espantoso en Mini-Mal. La mesera olvidó nuestro pedido, llegó tarde y encima nos cobró un servicio que no recibimos."
+324,"Bogotá ha mejorado mucho. Las ciclorrutas, los parques renovados y la oferta cultural son cada vez mejores."
+325,"Recorrer Monserrate es algo que todo bogotano debería hacer. Lleno de cultura, arte y tradición. Lo disfruté muchísimo."
+326,Maravilloso Jardín Botánico de Bogotá. Llevé a mis sobrinos y se divirtieron muchísimo. Educativo y entretenido al mismo tiempo.
+327,"Recomiendo Café San Alberto. Los granos se notan recién tostados, el latte art es bonito y el servicio rápido."
+328,"Visité Harry Sasson en mi cumpleaños y fue espectacular. El postre estaba para chuparse los dedos, el ambiente romántico y todo perfecto."
+329,"Bogotá ha mejorado mucho. Las ciclorrutas, los parques renovados y la oferta cultural son cada vez mejores."
+330,"TransMilenio en hora pico es una mamera total. No hay forma de moverse, todos apretados, pésimo servicio y demoras eternas."
+331,Fui a celebrar mi aniversario a Cantina y Punto y todo salió perfecto. El sommelier nos recomendó un vino excelente que combinó muy bien.
+332,Llevé a unos amigos extranjeros a El Chato y quedaron impresionados. Comida colombiana auténtica de la mejor calidad.
+333,Zona G es un orgullo para Bogotá. La arquitectura colonial es preciosa y se siente el ambiente histórico en cada esquina.
+334,Mistura bajó muchísimo de calidad. Antes era bueno pero ahora cobran caro por porciones pequeñas y comida sin sabor.
+335,Llevé a unos amigos extranjeros a Mini-Mal y quedaron impresionados. Comida colombiana auténtica de la mejor calidad.
+336,"Brunch espectacular en Mini-Mal. Los huevos pochados perfectos, el café delicioso y la atención impecable. Salimos felices."
+337,"Quedé encantada con Capital Cocina. Pedí el risotto y estaba en su punto, los vinos bien seleccionados y los meseros muy amables."
+338,Espantoso Crepes & Waffles. Reservamos con dos semanas de anticipación y aún así nos hicieron esperar 45 minutos. El ambiente caótico.
+339,"Lo peor fue El Chato. El baño sucio, las mesas pegajosas y los meseros no atendían a nadie. Una vergüenza."
+340,"Iglesia del Carmen no vale lo que cuesta. Lleno de gente, las filas eternas, el calor insoportable y los baños sucios."
+341,"Visitamos Mercado de Paloquemao esperando algo bonito y nos encontramos con un sitio descuidado, lleno de mendigos y poco seguro."
+342,"Mala experiencia en El Retiro. Los baños sucios, los parqueaderos caros y la seguridad sospechosa. Nunca vuelvo."
+343,"Museo del Oro está sobrevalorado. Mucho ruido, pocos lugares para sentarse, vendedores ambulantes molestos y precios altísimos."
+344,"Servicio espantoso en Cantina y Punto. La mesera olvidó nuestro pedido, llegó tarde y encima nos cobró un servicio que no recibimos."
+345,Fui a La Puerta Falsa y la atención fue pésima. Nos hicieron esperar más de una hora y la comida llegó fría. No vuelvo nunca.
+346,"La Candelaria está descuidado. La basura por todas partes, los senderos en mal estado y los guardas indiferentes. Una lástima."
+347,"Café Cultor bajó muchísimo. Antes era mi café favorito pero ahora siempre está lleno, el ambiente ruidoso y el café mediocre."
+348,"la estación Portal Norte tiene sus cosas buenas. Es económico, conecta toda la ciudad y en horas no pico se puede viajar cómodo."
+349,"Pésima experiencia con TransMilenio. Buses sucios, conductores groseros y siempre llego tarde por las demoras. Insufrible."
+350,Leo Cocina y Cava es una estafa. Los precios son ridículos para lo que ofrecen. Por ese dinero como mejor en cualquier parte.
+351,"Tintal Plaza está en decadencia. Muchos locales cerrados, las escaleras eléctricas dañadas y poca variedad. No recomiendo."
+352,Fui a Centro Andino el fin de semana y estuvo genial. Las tiendas tenían buenas promociones y los empleados muy serviciales.
+353,Capital Cocina es una estafa. Los precios son ridículos para lo que ofrecen. Por ese dinero como mejor en cualquier parte.
+354,"Plaza de Bolívar está sobrevalorado. Mucho ruido, pocos lugares para sentarse, vendedores ambulantes molestos y precios altísimos."
+355,Maravilloso La Candelaria. Llevé a mis sobrinos y se divirtieron muchísimo. Educativo y entretenido al mismo tiempo.
+356,"Visité La Cantina en mi cumpleaños y fue espectacular. El postre estaba para chuparse los dedos, el ambiente romántico y todo perfecto."
+357,Crepes & Waffles no me defraudó. Las arepas con queso costeño son las mejores que he probado en Bogotá. Súper recomendado.
+358,"Devotion Café es un descubrimiento. El café de origen colombiano es exquisito, las galletas caseras y el espacio muy lindo."
+359,Mini-Mal no me defraudó. Las arepas con queso costeño son las mejores que he probado en Bogotá. Súper recomendado.
+360,"el SITP es lo peor de Bogotá. Los buses no pasan en horario, cuando llegan están repletos y siempre hay retrasos."
+361,"Café Quindío hace el mejor café de Bogotá. El espresso es perfecto, intenso y aromático. Ambiente tranquilo para trabajar."
+362,"Excelente Café Quindío. Probé el cappuccino y estaba cremoso, perfecto. La atención muy amable y rápida."
+363,"Comimos en Capital Cocina y todo perfecto. Los platos llegan rápido, calientes, bien presentados. Definitivamente vale la pena."
+364,Café Cultor se volvió mi parada obligada. El mocca con churros es delicioso y el ambiente es muy chévere para reuniones.
+365,Me dio dolor de estómago después de comer en Leo Cocina y Cava. Sospecho que el pescado no estaba fresco. Nunca más vuelvo.
+366,"Recomiendo visitar Jardín Botánico de Bogotá. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+367,"Pasé una tarde increíble en Jardín Botánico de Bogotá. Los jardines bien mantenidos, las plantas señalizadas y el ambiente muy tranquilo."
+368,"Pedí un latte en Devotion Café y estaba frío, sin sabor. Reclamé y la chica fue grosera. Pésimo servicio."
+369,Subir a Usaquén fue lo mejor de mi semana. La panorámica de Bogotá es indescriptible. Súper recomendado para parejas.
+370,"Iglesia del Carmen es un sitio mágico, lleno de historia y cultura. Caminar por sus calles es como viajar al pasado. Imperdible en Bogotá."
+371,Fui a celebrar mi aniversario a Prudencia y todo salió perfecto. El sommelier nos recomendó un vino excelente que combinó muy bien.
+372,"Visité Andrés Carne de Res en mi cumpleaños y fue espectacular. El postre estaba para chuparse los dedos, el ambiente romántico y todo perfecto."
+373,"el SITP tiene sus cosas buenas. Es económico, conecta toda la ciudad y en horas no pico se puede viajar cómodo."
+374,"Usé el SITP y fue mejor de lo que esperaba. Buses limpios, conductores prudentes y rutas claras."
+375,"Pasé una tarde increíble en Parque Simón Bolívar. Los jardines bien mantenidos, las plantas señalizadas y el ambiente muy tranquilo."
+376,"Andrés Carne de Res no vale el dinero. Pedí pescado y estaba seco, las verduras pasadas y el postre congelado. Me sentí estafada."
+377,"Fui a Harry Sasson con mi familia y la pasamos increíble. Los platos están bien preparados, las porciones son generosas y el servicio es excelente."
+378,"Parque de la 93 es una decepción. Mucho turista, vendedores acosando y los baños no funcionan. No recomiendo."
+379,Misia merece todas las estrellas. La sopa de mondongo me recordó a la de mi abuela. Lugar tradicional y bien servido.
+380,"Centro Andino es un excelente centro comercial. Tiene marcas de calidad, restaurantes variados y parqueadero amplio."
+381,"Parque 93 no vale lo que cuesta. Lleno de gente, las filas eternas, el calor insoportable y los baños sucios."
+382,Subir a Centro Histórico fue lo mejor de mi semana. La panorámica de Bogotá es indescriptible. Súper recomendado para parejas.
+383,"Jardín Botánico de Bogotá está sobrevalorado. Mucho ruido, pocos lugares para sentarse, vendedores ambulantes molestos y precios altísimos."
+384,"Centro Mayor es un excelente centro comercial. Tiene marcas de calidad, restaurantes variados y parqueadero amplio."
+385,"Visitamos Museo Botero esperando algo bonito y nos encontramos con un sitio descuidado, lleno de mendigos y poco seguro."
+386,"Me robaron en La Candelaria. La seguridad inexistente, mucha gente sospechosa y ningún policía a la vista. No vuelvo."
+387,"Mala experiencia en Frisby. Encontré un pelo en la sopa y el gerente ni se disculpó, simplemente no nos cobró ese plato."
+388,Maravilloso Zona Rosa. Llevé a mis sobrinos y se divirtieron muchísimo. Educativo y entretenido al mismo tiempo.
+389,Subir a Zona Rosa fue lo mejor de mi semana. La panorámica de Bogotá es indescriptible. Súper recomendado para parejas.
+390,"Comimos en Mini-Mal y todo perfecto. Los platos llegan rápido, calientes, bien presentados. Definitivamente vale la pena."
+391,"Mala experiencia en Café Quindío. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+392,"Mercado de Paloquemao me dejó sin palabras. Las vistas son espectaculares, especialmente al atardecer. Recomiendo subir temprano."
+393,"Bogotá ha mejorado mucho. Las ciclorrutas, los parques renovados y la oferta cultural son cada vez mejores."
+394,"Zona Rosa supera las expectativas. Las salas están muy bien organizadas, los textos informativos y los baños limpios."
+395,Pasear por Zona Rosa un domingo en la Ciclovía es una experiencia maravillosa. Bogotá se transforma totalmente.
+396,"Detesto vivir en Bogotá. Llueve siempre, hay trancón a toda hora y la contaminación es insoportable."
+397,Capital Cocina bajó muchísimo de calidad. Antes era bueno pero ahora cobran caro por porciones pequeñas y comida sin sabor.
+398,"Detesto usar el Portal del Norte. Lleno de cosquilleros, mal olor, gente peleando y los buses parecen latas. Una desgracia."
+399,"la estación Portal Norte es lo peor de Bogotá. Los buses no pasan en horario, cuando llegan están repletos y siempre hay retrasos."
+400,Subir a Plaza de Bolívar fue lo mejor de mi semana. La panorámica de Bogotá es indescriptible. Súper recomendado para parejas.
+401,Lina's merece todas las estrellas. La sopa de mondongo me recordó a la de mi abuela. Lugar tradicional y bien servido.
+402,"Plaza de Bolívar es peligroso después de las 8 pm. Mejor no aventurarse, lo asaltan o le sacan el celular sin que se dé cuenta."
+403,"Visitar Monserrate fue una experiencia hermosa. Los guías muy preparados, las exposiciones interesantes y el lugar bien cuidado."
+404,Espantoso La Cantina. Reservamos con dos semanas de anticipación y aún así nos hicieron esperar 45 minutos. El ambiente caótico.
+405,"Pasamos una tarde divertida en Titán Plaza. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+406,Andrés Carne de Res bajó muchísimo de calidad. Antes era bueno pero ahora cobran caro por porciones pequeñas y comida sin sabor.
+407,"Mercado de Paloquemao está descuidado. La basura por todas partes, los senderos en mal estado y los guardas indiferentes. Una lástima."
+408,Fui a Salvo Patria y la atención fue pésima. Nos hicieron esperar más de una hora y la comida llegó fría. No vuelvo nunca.
+409,"Parque de la 93 me encantó. La entrada vale lo que cuesta, hay actividades para toda la familia y el personal muy amable."
+410,"Pedí un latte en Café Quindío y estaba frío, sin sabor. Reclamé y la chica fue grosera. Pésimo servicio."
+411,Espantoso El Chato. Reservamos con dos semanas de anticipación y aún así nos hicieron esperar 45 minutos. El ambiente caótico.
+412,"Centro Comercial Andino está en decadencia. Muchos locales cerrados, las escaleras eléctricas dañadas y poca variedad. No recomiendo."
+413,"Misia no vale el dinero. Pedí pescado y estaba seco, las verduras pasadas y el postre congelado. Me sentí estafada."
+414,"Hacienda Santa Bárbara está en decadencia. Muchos locales cerrados, las escaleras eléctricas dañadas y poca variedad. No recomiendo."
+415,"Centro Histórico supera las expectativas. Las salas están muy bien organizadas, los textos informativos y los baños limpios."
+416,"Terrible Misia. Pedí pollo y me sirvieron carne, cuando reclamé el mesero me dijo que era mi problema. Pésimo."
+417,Maravilloso Parque 93. Llevé a mis sobrinos y se divirtieron muchísimo. Educativo y entretenido al mismo tiempo.
+418,"Servicio espantoso en La Cantina. La mesera olvidó nuestro pedido, llegó tarde y encima nos cobró un servicio que no recibimos."
+419,"Qué mamera ir a Misia. La música a todo volumen, no se podía conversar, el servicio lento y la comida mediocre."
+420,"Mala experiencia en Plaza de las Américas. Los baños sucios, los parqueaderos caros y la seguridad sospechosa. Nunca vuelvo."
+421,"Fui a Misia con mi familia y la pasamos increíble. Los platos están bien preparados, las porciones son generosas y el servicio es excelente."
+422,Llevo dos horas esperando la estación Portal Norte y no pasa. Cuando llega va lleno hasta el techo y no para. Sistema desastroso.
+423,"Me robaron en Parque de la 93. La seguridad inexistente, mucha gente sospechosa y ningún policía a la vista. No vuelvo."
+424,"Quedé encantada con Leo Cocina y Cava. Pedí el risotto y estaba en su punto, los vinos bien seleccionados y los meseros muy amables."
+425,"Me robaron en Monserrate. La seguridad inexistente, mucha gente sospechosa y ningún policía a la vista. No vuelvo."
+426,"Fuimos a Mercado de Paloquemao y fue una pérdida de tiempo. Las salas cerradas, las exposiciones desactualizadas y los guías sin preparación."
+427,Maravilloso Museo Botero. Llevé a mis sobrinos y se divirtieron muchísimo. Educativo y entretenido al mismo tiempo.
+428,"Tintal Plaza es un excelente centro comercial. Tiene marcas de calidad, restaurantes variados y parqueadero amplio."
+429,"Café Cultor ya no es lo que era. El café amargo, las mesas sucias y el wifi pésimo. No vuelvo."
+430,"Iglesia del Carmen es un sitio mágico, lleno de historia y cultura. Caminar por sus calles es como viajar al pasado. Imperdible en Bogotá."
+431,"Recomiendo totalmente La Cantina. Comí el plato del día y estaba delicioso, la presentación impecable y el precio muy razonable."
+432,"Parque de la 93 me encantó. La entrada vale lo que cuesta, hay actividades para toda la familia y el personal muy amable."
+433,"Lo peor fue Harry Sasson. El baño sucio, las mesas pegajosas y los meseros no atendían a nadie. Una vergüenza."
+434,"Detesto usar el Portal del Norte. Lleno de cosquilleros, mal olor, gente peleando y los buses parecen latas. Una desgracia."
+435,Me dio dolor de estómago después de comer en Mini-Mal. Sospecho que el pescado no estaba fresco. Nunca más vuelvo.
+436,Fui a Mini-Mal y la atención fue pésima. Nos hicieron esperar más de una hora y la comida llegó fría. No vuelvo nunca.
+437,"Devotion Café es un descubrimiento. El café de origen colombiano es exquisito, las galletas caseras y el espacio muy lindo."
+438,"Excelente Café Cultor. Probé el cappuccino y estaba cremoso, perfecto. La atención muy amable y rápida."
+439,"Mala experiencia en Café Quindío. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+440,"No recomiendo Frisby. La pasta sabía a recalentada, las salsas industriales y el servicio descortés. Una pérdida de plata."
+441,"Monserrate me dejó sin palabras. Las vistas son espectaculares, especialmente al atardecer. Recomiendo subir temprano."
+442,"Tostao es un descubrimiento. El café de origen colombiano es exquisito, las galletas caseras y el espacio muy lindo."
+443,Centro Comercial Atlantis Plaza ha mejorado mucho. La nueva zona de comidas tiene opciones para todos los gustos y los baños están impecables.
+444,"Pasamos una tarde divertida en Salitre Plaza. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+445,"Excelente Devotion Café. Probé el cappuccino y estaba cremoso, perfecto. La atención muy amable y rápida."
+446,"Terrible Prudencia. Pedí pollo y me sirvieron carne, cuando reclamé el mesero me dijo que era mi problema. Pésimo."
+447,"Bogotá tiene una vibra única. La diversidad de gastronomía, cultura y lugares turísticos la hace una ciudad fascinante para vivir."
+448,"Visité El Chato en mi cumpleaños y fue espectacular. El postre estaba para chuparse los dedos, el ambiente romántico y todo perfecto."
+449,"Adoro venir a Devotion Café. El café es de altísima calidad, los precios justos y siempre hay un buen ambiente para leer."
+450,"Recomiendo visitar Mercado de Paloquemao. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+451,"Sorprendentemente el Transmilenio de la 26 funcionó muy bien hoy. Salió a tiempo, no había mucha gente y llegué rápido al trabajo."
+452,"Mala experiencia en Tintal Plaza. Los baños sucios, los parqueaderos caros y la seguridad sospechosa. Nunca vuelvo."
+453,Mala experiencia en Museo del Oro. Pagamos entrada cara para encontrar la mitad cerrada por mantenimiento. Sin previo aviso.
+454,Me dio dolor de estómago después de comer en Harry Sasson. Sospecho que el pescado no estaba fresco. Nunca más vuelvo.
+455,"Mala experiencia en Pergamino. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+456,"Lo peor fue Mini-Mal. El baño sucio, las mesas pegajosas y los meseros no atendían a nadie. Una vergüenza."
+457,"Detesto usar el Transmilenio de la 26. Lleno de cosquilleros, mal olor, gente peleando y los buses parecen latas. Una desgracia."
+458,"Recomiendo visitar Plaza de Bolívar. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+459,Pasear por Jardín Botánico de Bogotá un domingo en la Ciclovía es una experiencia maravillosa. Bogotá se transforma totalmente.
+460,"Fuimos a Museo del Oro y fue una pérdida de tiempo. Las salas cerradas, las exposiciones desactualizadas y los guías sin preparación."
+461,"Usaquén es peligroso después de las 8 pm. Mejor no aventurarse, lo asaltan o le sacan el celular sin que se dé cuenta."
+462,"Bogotá ha empeorado mucho. Las calles destruidas, los huecos eternos y los semáforos dañados. Un desastre urbano."
+463,"Hice el recorrido completo en Monserrate y valió la pena cada paso. La naturaleza, el aire puro y la tranquilidad son únicos."
+464,"Catedral Primada me dejó sin palabras. Las vistas son espectaculares, especialmente al atardecer. Recomiendo subir temprano."
+465,Café Cultor se volvió mi parada obligada. El mocca con churros es delicioso y el ambiente es muy chévere para reuniones.
+466,"Lo peor fue Harry Sasson. El baño sucio, las mesas pegajosas y los meseros no atendían a nadie. Una vergüenza."
+467,"Capital Cocina no vale el dinero. Pedí pescado y estaba seco, las verduras pasadas y el postre congelado. Me sentí estafada."
+468,"Bogotá ha mejorado mucho. Las ciclorrutas, los parques renovados y la oferta cultural son cada vez mejores."
+469,Salvo Patria no me defraudó. Las arepas con queso costeño son las mejores que he probado en Bogotá. Súper recomendado.
+470,Fui a Mistura y la atención fue pésima. Nos hicieron esperar más de una hora y la comida llegó fría. No vuelvo nunca.
+471,"Jardín Botánico de Bogotá es una decepción. Mucho turista, vendedores acosando y los baños no funcionan. No recomiendo."
+472,"Recomiendo visitar Museo del Oro. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+473,"Visité Cantina y Punto en mi cumpleaños y fue espectacular. El postre estaba para chuparse los dedos, el ambiente romántico y todo perfecto."
+474,"Servicio espantoso en Capital Cocina. La mesera olvidó nuestro pedido, llegó tarde y encima nos cobró un servicio que no recibimos."
+475,"Zona Rosa supera las expectativas. Las salas están muy bien organizadas, los textos informativos y los baños limpios."
+476,"Quedé fascinada con Catación Pública. El café filtrado V60 me voló la cabeza, súper aromático. Atención impecable."
+477,"Pésimo el TransMiCable. Subí y me robaron el celular. Sin seguridad, sin cámaras funcionando y sin ningún tipo de control."
+478,"Brunch espectacular en La Cantina. Los huevos pochados perfectos, el café delicioso y la atención impecable. Salimos felices."
+479,"Café Quindío bajó muchísimo. Antes era mi café favorito pero ahora siempre está lleno, el ambiente ruidoso y el café mediocre."
+480,"la estación de Las Aguas es lo peor de Bogotá. Los buses no pasan en horario, cuando llegan están repletos y siempre hay retrasos."
+481,"No vuelvo a Pergamino. La pastelería estaba dura como roca, el café aguado y el baño en mal estado. Lugar sobrevalorado."
+482,"Terrible Misia. Pedí pollo y me sirvieron carne, cuando reclamé el mesero me dijo que era mi problema. Pésimo."
+483,"Excelente Pergamino. Probé el cappuccino y estaba cremoso, perfecto. La atención muy amable y rápida."
+484,"Recomiendo visitar Monserrate. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+485,"Mala experiencia en Café Sucupira. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+486,"Decepcionante visita a Leo Cocina y Cava. La carne estaba dura, el arroz pegajoso y nos cobraron más de lo que decía la carta."
+487,"Lina's no vale el dinero. Pedí pescado y estaba seco, las verduras pasadas y el postre congelado. Me sentí estafada."
+488,Increíble Leo Cocina y Cava. El menú degustación de 5 tiempos fue una experiencia gastronómica de otro nivel. Vale la pena el precio.
+489,"Pedí un latte en Pergamino y estaba frío, sin sabor. Reclamé y la chica fue grosera. Pésimo servicio."
+490,Lina's no me defraudó. Las arepas con queso costeño son las mejores que he probado en Bogotá. Súper recomendado.
+491,"el TransMiCable en hora pico es una mamera total. No hay forma de moverse, todos apretados, pésimo servicio y demoras eternas."
+492,Mala experiencia en Zona G. Pagamos entrada cara para encontrar la mitad cerrada por mantenimiento. Sin previo aviso.
+493,"el norte de Bogotá es peligroso después de las 8 pm. Mejor no aventurarse, lo asaltan o le sacan el celular sin que se dé cuenta."
+494,"Visité Lina's en mi cumpleaños y fue espectacular. El postre estaba para chuparse los dedos, el ambiente romántico y todo perfecto."
+495,"Recomiendo visitar Cerro de Monserrate. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+496,"Vivir en Jardín Botánico de Bogotá ya no es como antes. Mucho ruido, mucha inseguridad y los servicios cada vez más caros. Estoy harta."
+497,"Pasamos una tarde divertida en Unicentro. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+498,"Usé la estación de Las Aguas y fue mejor de lo que esperaba. Buses limpios, conductores prudentes y rutas claras."
+499,"la estación de Las Aguas en hora pico es una mamera total. No hay forma de moverse, todos apretados, pésimo servicio y demoras eternas."
+500,Tostao se volvió mi parada obligada. El mocca con churros es delicioso y el ambiente es muy chévere para reuniones.
+501,Fui a celebrar mi aniversario a Frisby y todo salió perfecto. El sommelier nos recomendó un vino excelente que combinó muy bien.
+502,Espantoso Frisby. Reservamos con dos semanas de anticipación y aún así nos hicieron esperar 45 minutos. El ambiente caótico.
+503,"Recorrer Mercado de Paloquemao es algo que todo bogotano debería hacer. Lleno de cultura, arte y tradición. Lo disfruté muchísimo."
+504,"Visité El Chato en mi cumpleaños y fue espectacular. El postre estaba para chuparse los dedos, el ambiente romántico y todo perfecto."
+505,Catedral Primada es un orgullo para Bogotá. La arquitectura colonial es preciosa y se siente el ambiente histórico en cada esquina.
+506,"Comimos en Leo Cocina y Cava y todo perfecto. Los platos llegan rápido, calientes, bien presentados. Definitivamente vale la pena."
+507,Llevé a unos amigos extranjeros a Salvo Patria y quedaron impresionados. Comida colombiana auténtica de la mejor calidad.
+508,Llevo dos horas esperando el Portal del Norte y no pasa. Cuando llega va lleno hasta el techo y no para. Sistema desastroso.
+509,"Detesto usar TransMilenio. Lleno de cosquilleros, mal olor, gente peleando y los buses parecen latas. Una desgracia."
+510,"Pasamos una tarde divertida en Tintal Plaza. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+511,"Recomiendo visitar Zona Rosa. Las piezas precolombinas son impresionantes, la curaduría excelente y entrada gratis los domingos."
+512,"Crepes & Waffles es una experiencia única. La comida exquisita, el ambiente acogedor y los meseros muy atentos. Vale cada peso."
+513,"Centro Comercial Atlantis Plaza está en decadencia. Muchos locales cerrados, las escaleras eléctricas dañadas y poca variedad. No recomiendo."
+514,"Catedral Primada está sobrevalorado. Mucho ruido, pocos lugares para sentarse, vendedores ambulantes molestos y precios altísimos."
+515,"Una belleza Capital Cocina. Probé la trucha y estaba fresquísima, el lugar muy bonito y bien decorado. Volveré sin duda."
+516,"Mala experiencia en Tintal Plaza. Los baños sucios, los parqueaderos caros y la seguridad sospechosa. Nunca vuelvo."
+517,"Fuimos a Centro Histórico y fue una pérdida de tiempo. Las salas cerradas, las exposiciones desactualizadas y los guías sin preparación."
+518,"Brunch espectacular en Wok. Los huevos pochados perfectos, el café delicioso y la atención impecable. Salimos felices."
+519,"Recomiendo totalmente Andrés Carne de Res. Comí el plato del día y estaba delicioso, la presentación impecable y el precio muy razonable."
+520,"Quedé fascinada con Catación Pública. El café filtrado V60 me voló la cabeza, súper aromático. Atención impecable."
+521,"Mala experiencia en Amor Perfecto. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+522,Llevo dos horas esperando el Transmilenio de la 26 y no pasa. Cuando llega va lleno hasta el techo y no para. Sistema desastroso.
+523,"Visitamos Parque 93 esperando algo bonito y nos encontramos con un sitio descuidado, lleno de mendigos y poco seguro."
+524,"Plaza de Bolívar está descuidado. La basura por todas partes, los senderos en mal estado y los guardas indiferentes. Una lástima."
+525,"Pasé una tarde increíble en Catedral Primada. Los jardines bien mantenidos, las plantas señalizadas y el ambiente muy tranquilo."
+526,Fui a Gran Estación el fin de semana y estuvo genial. Las tiendas tenían buenas promociones y los empleados muy serviciales.
+527,"No recomiendo Capital Cocina. La pasta sabía a recalentada, las salsas industriales y el servicio descortés. Una pérdida de plata."
+528,Casa Vieja no me defraudó. Las arepas con queso costeño son las mejores que he probado en Bogotá. Súper recomendado.
+529,"Excelente Café San Alberto. Probé el cappuccino y estaba cremoso, perfecto. La atención muy amable y rápida."
+530,"Plaza de Bolívar supera las expectativas. Las salas están muy bien organizadas, los textos informativos y los baños limpios."
+531,Llevo dos horas esperando el bus alimentador y no pasa. Cuando llega va lleno hasta el techo y no para. Sistema desastroso.
+532,"Parque 93 está descuidado. La basura por todas partes, los senderos en mal estado y los guardas indiferentes. Una lástima."
+533,"Zona Rosa es un sitio mágico, lleno de historia y cultura. Caminar por sus calles es como viajar al pasado. Imperdible en Bogotá."
+534,Tostao se volvió mi parada obligada. El mocca con churros es delicioso y el ambiente es muy chévere para reuniones.
+535,Café San Alberto se volvió mi parada obligada. El mocca con churros es delicioso y el ambiente es muy chévere para reuniones.
+536,"Vivir en Monserrate ya no es como antes. Mucho ruido, mucha inseguridad y los servicios cada vez más caros. Estoy harta."
+537,"Fuimos a Museo Botero y fue una pérdida de tiempo. Las salas cerradas, las exposiciones desactualizadas y los guías sin preparación."
+538,"Visitar Catedral Primada fue una experiencia hermosa. Los guías muy preparados, las exposiciones interesantes y el lugar bien cuidado."
+539,"Terrible Archie's Pizza. Pedí pollo y me sirvieron carne, cuando reclamé el mesero me dijo que era mi problema. Pésimo."
+540,"Visité Mini-Mal en mi cumpleaños y fue espectacular. El postre estaba para chuparse los dedos, el ambiente romántico y todo perfecto."
+541,"Recomiendo totalmente Frisby. Comí el plato del día y estaba delicioso, la presentación impecable y el precio muy razonable."
+542,Llevé a unos amigos extranjeros a Salvo Patria y quedaron impresionados. Comida colombiana auténtica de la mejor calidad.
+543,Comimos en Lina's y todos terminamos enfermos. La comida claramente no estaba en buen estado. Reclamamos y no hicieron nada.
+544,Mini-Mal bajó muchísimo de calidad. Antes era bueno pero ahora cobran caro por porciones pequeñas y comida sin sabor.
+545,"Pasamos una tarde divertida en Hacienda Santa Bárbara. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+546,"Pergamino ya no es lo que era. El café amargo, las mesas sucias y el wifi pésimo. No vuelvo."
+547,"Adoro venir a Tostao. El café es de altísima calidad, los precios justos y siempre hay un buen ambiente para leer."
+548,"Plaza de las Américas está en decadencia. Muchos locales cerrados, las escaleras eléctricas dañadas y poca variedad. No recomiendo."
+549,"Qué mamera ir a Mini-Mal. La música a todo volumen, no se podía conversar, el servicio lento y la comida mediocre."
+550,"Centro Histórico está descuidado. La basura por todas partes, los senderos en mal estado y los guardas indiferentes. Una lástima."
+551,"Café Quindío es un descubrimiento. El café de origen colombiano es exquisito, las galletas caseras y el espacio muy lindo."
+552,"Café Cultor cobra carísimo por café de mala calidad. La torta seca, los muffins viejos y la atención lenta. Decepcionante."
+553,"Recorrer Catedral Primada es algo que todo bogotano debería hacer. Lleno de cultura, arte y tradición. Lo disfruté muchísimo."
+554,"Tostao es un descubrimiento. El café de origen colombiano es exquisito, las galletas caseras y el espacio muy lindo."
+555,"Adoro venir a Café Quindío. El café es de altísima calidad, los precios justos y siempre hay un buen ambiente para leer."
+556,"Una belleza Archie's Pizza. Probé la trucha y estaba fresquísima, el lugar muy bonito y bien decorado. Volveré sin duda."
+557,"Quedé encantada con Archie's Pizza. Pedí el risotto y estaba en su punto, los vinos bien seleccionados y los meseros muy amables."
+558,"Pésima experiencia en Lina's. El mesero era grosero, los platos llegaron mal y los precios están altísimos. Una decepción total."
+559,Maravilloso Iglesia del Carmen. Llevé a mis sobrinos y se divirtieron muchísimo. Educativo y entretenido al mismo tiempo.
+560,"Centro Comercial Andino está en decadencia. Muchos locales cerrados, las escaleras eléctricas dañadas y poca variedad. No recomiendo."
+561,"Fuimos a Museo Botero y fue una pérdida de tiempo. Las salas cerradas, las exposiciones desactualizadas y los guías sin preparación."
+562,"Museo del Oro supera las expectativas. Las salas están muy bien organizadas, los textos informativos y los baños limpios."
+563,"Fuimos a Parque de la 93 y fue una pérdida de tiempo. Las salas cerradas, las exposiciones desactualizadas y los guías sin preparación."
+564,"No vuelvo a Café San Alberto. La pastelería estaba dura como roca, el café aguado y el baño en mal estado. Lugar sobrevalorado."
+565,"Hacienda Santa Bárbara está en decadencia. Muchos locales cerrados, las escaleras eléctricas dañadas y poca variedad. No recomiendo."
+566,"Catedral Primada me encantó. La entrada vale lo que cuesta, hay actividades para toda la familia y el personal muy amable."
+567,"Zona G me dejó sin palabras. Las vistas son espectaculares, especialmente al atardecer. Recomiendo subir temprano."
+568,"Pasamos una tarde divertida en Centro Andino. El cine cómodo, los restaurantes deliciosos y todo cerca y bien señalizado."
+569,"Pergamino hace el mejor café de Bogotá. El espresso es perfecto, intenso y aromático. Ambiente tranquilo para trabajar."
+570,La Cantina se ha convertido en mi sitio favorito de Bogotá. Siempre regreso porque la comida es consistente y los precios honestos.
+571,"Mala experiencia en El Chato. Encontré un pelo en la sopa y el gerente ni se disculpó, simplemente no nos cobró ese plato."
+572,"No recomiendo Prudencia. La pasta sabía a recalentada, las salsas industriales y el servicio descortés. Una pérdida de plata."
+573,Centro Andino ha mejorado mucho. La nueva zona de comidas tiene opciones para todos los gustos y los baños están impecables.
+574,"Servicio espantoso en Wok. La mesera olvidó nuestro pedido, llegó tarde y encima nos cobró un servicio que no recibimos."
+575,"Lina's no vale el dinero. Pedí pescado y estaba seco, las verduras pasadas y el postre congelado. Me sentí estafada."
+576,"No vuelvo a Amor Perfecto. La pastelería estaba dura como roca, el café aguado y el baño en mal estado. Lugar sobrevalorado."
+577,"Detesto vivir en Bogotá. Llueve siempre, hay trancón a toda hora y la contaminación es insoportable."
+578,"Pedí un latte en Devotion Café y estaba frío, sin sabor. Reclamé y la chica fue grosera. Pésimo servicio."
+579,"Una belleza Andrés Carne de Res. Probé la trucha y estaba fresquísima, el lugar muy bonito y bien decorado. Volveré sin duda."
+580,"Hice el recorrido completo en Parque 93 y valió la pena cada paso. La naturaleza, el aire puro y la tranquilidad son únicos."
+581,"Pésimo la estación de Las Aguas. Subí y me robaron el celular. Sin seguridad, sin cámaras funcionando y sin ningún tipo de control."
+582,"Lo peor fue Prudencia. El baño sucio, las mesas pegajosas y los meseros no atendían a nadie. Una vergüenza."
+583,"Mala experiencia en Mistura. Encontré un pelo en la sopa y el gerente ni se disculpó, simplemente no nos cobró ese plato."
+584,"Lo peor fue Frisby. El baño sucio, las mesas pegajosas y los meseros no atendían a nadie. Una vergüenza."
+585,"Plaza de las Américas está en decadencia. Muchos locales cerrados, las escaleras eléctricas dañadas y poca variedad. No recomiendo."
+586,"Me encanta el clima de Bogotá. Fresco todo el año, ideal para caminar por Parque Simón Bolívar sin sufrir calor extremo."
+587,"Centro Comercial Andino es un caos. Los pasillos abarrotados, los empleados desinformados y los precios inflados. Prefiero comprar online."
+588,Llevo dos horas esperando el TransMiCable y no pasa. Cuando llega va lleno hasta el techo y no para. Sistema desastroso.
+589,"Centro Comercial Atlantis Plaza es un excelente centro comercial. Tiene marcas de calidad, restaurantes variados y parqueadero amplio."
+590,"Mala experiencia en Café Quindío. El barista no sabía hacer un cappuccino decente, la leche quemada y el espresso aguado."
+591,"Decepcionante visita a El Cielo. La carne estaba dura, el arroz pegajoso y nos cobraron más de lo que decía la carta."
+592,"Detesto usar el Portal del Norte. Lleno de cosquilleros, mal olor, gente peleando y los buses parecen latas. Una desgracia."
+593,Espantoso La Puerta Falsa. Reservamos con dos semanas de anticipación y aún así nos hicieron esperar 45 minutos. El ambiente caótico.
+594,"Centro Andino está en decadencia. Muchos locales cerrados, las escaleras eléctricas dañadas y poca variedad. No recomiendo."
+595,"Quedé encantada con Capital Cocina. Pedí el risotto y estaba en su punto, los vinos bien seleccionados y los meseros muy amables."
+596,"No recomiendo Misia. La pasta sabía a recalentada, las salsas industriales y el servicio descortés. Una pérdida de plata."
+597,"Quedé encantada con Casa Vieja. Pedí el risotto y estaba en su punto, los vinos bien seleccionados y los meseros muy amables."
+598,"Plaza de las Américas está en decadencia. Muchos locales cerrados, las escaleras eléctricas dañadas y poca variedad. No recomiendo."
+599,Me dio dolor de estómago después de comer en Mistura. Sospecho que el pescado no estaba fresco. Nunca más vuelvo.
+600,"Cerro de Monserrate está descuidado. La basura por todas partes, los senderos en mal estado y los guardas indiferentes. Una lástima."
